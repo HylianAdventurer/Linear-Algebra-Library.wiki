@@ -1,0 +1,24 @@
+# Functions
+## Mathmatics
+* [`trace()`](trace)
+* [`add()`](add)
+* [`subtract()`]()
+* [`multiply()`]()
+* [`determinant()`]()
+* [`cofactor()`]()
+* [`minor()`]()
+* [`transpose()`]()
+* [`matrixOfCofactors()`]()
+* [`matrixOfMinors()`]()
+* [`adjoint()`]()
+* [`inverse()`]()
+
+## Utilities
+* [`validMatrix()`]()
+* [`getSize()`]()
+* [`getHeight()`]()
+* [`getWidth()`]()
+* [`isSquare()`]()
+* [`newMatrix()`]()
+* [`newIdentity()`]()
+* [`toString()`]()
