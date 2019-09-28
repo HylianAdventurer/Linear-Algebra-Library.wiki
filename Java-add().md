@@ -10,8 +10,8 @@ Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](
 * 'double[][]': Resulting matrix from the sum of `m1` and `m2`
 
 #### Throws
-* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown when the matrix is not square
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown when sizes of matrices do not match
 
 ### `public static double[] add(double[] v1, double[] v2)`
 ### Parameters
@@ -21,7 +21,7 @@ Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](
 * 'double[]': Resulting vector from the sum of `v1` and `v2`
 
 #### Throws
-* [`VectorSizeMismatchException`](Java-VectorSizeMismatchException): Thrown when the matrix is not square
+* [`VectorSizeMismatchException`](Java-VectorSizeMismatchException): Thrown when sizes of vectors do not match
 
 ## Usage Notes
 * These two functions only differ in that one deals with `double[][]` (namely matrices) and the other with `double[]` (namely vectors).
