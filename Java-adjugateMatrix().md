@@ -2,12 +2,12 @@
 Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a matrix
 
 ## Method Signatures
-### `public static double[][] adjugateMatrix(double[][] m)`
+#### `public static double[][] adjugateMatrix(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find adjugate matrix of
 
 #### Returns
-* 'double[][]': The adjugate matrix of the given matrix
+* `double[][]`: The adjugate matrix of the given matrix
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
