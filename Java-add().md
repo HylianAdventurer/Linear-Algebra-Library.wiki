@@ -1,7 +1,7 @@
 ## Description
 Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](https://en.wikipedia.org/wiki/Euclidean_vector#Addition_and_subtraction) together.
 
-## Method Signitures
+## Method Signatures
 ### `public static double[][] add(double[][] m1, double[][] m2)`
 #### Parameters
 * `m1`, `m2` - `double[][]`: Matrices used for addition
