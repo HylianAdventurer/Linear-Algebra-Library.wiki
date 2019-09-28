@@ -1,0 +1,24 @@
+# Functions
+## Mathmatics
+* [`trace()`](Java-trace())
+* [`add()`](Java-add())
+* [`subtract()`](Java-subtract())
+* [`multiply()`](Java-multiply())
+* [`determinant()`](Java-determinant())
+* [`cofactor()`](Java-cofactor())
+* [`minor()`](Java-minor())
+* [`transpose()`](Java-transpose())
+* [`matrixOfCofactors()`](Java-matrixOfCofactors())
+* [`matrixOfMinors()`](Java-matrixOfMinors())
+* [`adjoint()`](Java-adjoint())
+* [`inverse()`](Java-inverse())
+
+## Utilities
+* [`validMatrix()`](Java-validMatrix())
+* [`getSize()`](Java-getSize())
+* [`getHeight()`](Java-getHeight())
+* [`getWidth()`](Java-getWidth())
+* [`isSquare()`](Java-isSquare())
+* [`newMatrix()`](Java-newMatrix())
+* [`newIdentityMatrix()`](Java-newIdentityMatrix())
+* [`toString()`](Java-toString())
