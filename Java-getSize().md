@@ -13,4 +13,4 @@ Returns the size of a given matrix
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
 
 ## Usage Notes
-* using m.length and m[0].length will also return the same value for height and width and is faster. However, `getSize()` also checks to make sure the matrix is valid and throw `InvalidMatrixException` if not.
+* using `m.length` and `m[0].length` will also return the same value for height and width and is faster. However, `getSize()` also checks to make sure the matrix is valid and throw `InvalidMatrixException` if not.
