@@ -2,12 +2,12 @@
 Returns the [matrix of cofactors](https://en.wikipedia.org/wiki/Minor_(linear_algebra)#Inverse_of_a_matrix) for a given matrix
 
 ## Method Signatures
-### `public static double[][] matrixOfCofactors(double[][] m)`
+#### `public static double[][] matrixOfCofactors(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find the matrix of cofactors of
 
 #### Returns
-* 'double[][]': The matrix of cofactors for the given matrix
+* `double[][]`: The matrix of cofactors for the given matrix
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
