@@ -13,4 +13,4 @@ Returns the height (number of rows) of a matrix
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
 
 ## Usage Notes
-* using m.length will also return the same value for height and is faster. However, `getHeight()` also checks to make sure the matrix is valid and throw `InvalidMatrixException` if not.
+* using `m.length` will also return the same value for height and is faster. However, `getHeight()` also checks to make sure the matrix is valid and throw `InvalidMatrixException` if not.
