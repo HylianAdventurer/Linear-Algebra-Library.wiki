@@ -17,4 +17,4 @@ Returns a string that describes a matrix or vector
 * `String`: String describing given vector
 
 ## Usage Notes
-* The function will work for any `double[]` or `double[][]` even if it would otherwise throw an [`InvalidMatrixException`](Java-InvalidMatrixException). This is done for error checking purposes so the entire array can be seen and spot any abnormalities.
+* The function will work for any `double[]` or `double[][]` even if it would otherwise throw an [`InvalidMatrixException`](Java-InvalidMatrixException). This is useful for debugging.
