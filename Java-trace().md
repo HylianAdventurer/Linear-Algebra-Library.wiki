@@ -1,7 +1,7 @@
 ## Description
 Returns the [trace](https://en.wikipedia.org/wiki/Trace_(linear_algebra)) of a matrix
 
-## Method Signitures
+## Method Signatures
 ### `public static double trace(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find trace of
