@@ -1,4 +1,3 @@
-# Functions
 ## Mathmatics
 * [`add()`](Java-add()) - Returns the sum of two matrices or vectors
 * [`adjugateMatrix()`](Java-adjugateMatrix()) - Returns the adjugate matrix of a given matrix
