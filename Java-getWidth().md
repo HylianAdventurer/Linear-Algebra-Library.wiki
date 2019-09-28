@@ -11,3 +11,6 @@ Returns the width (the number of columns) of a given matrix
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+
+## Usage Notes
+* using m[0].length will also return the same value for width and is faster. However, `getHeight()` also checks to make sure the matrix is valid and throw `InvalidMatrixException` if not.
