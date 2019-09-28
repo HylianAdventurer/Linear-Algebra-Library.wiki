@@ -2,12 +2,12 @@
 Returns the [trace](https://en.wikipedia.org/wiki/Trace_(linear_algebra)) of a matrix
 
 ## Method Signatures
-### `public static double trace(double[][] m)`
+#### `public static double trace(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find trace of
 
 #### Returns
-* 'double': The trace of the matrix
+* `double`: The trace of the matrix
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
