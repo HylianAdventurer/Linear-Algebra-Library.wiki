@@ -1,17 +1,17 @@
 # Functions
 ## Mathmatics
-* [`trace()`](Java-trace())
 * [`add()`](Java-add())
-* [`subtract()`](Java-subtract())
-* [`multiply()`](Java-multiply())
-* [`determinant()`](Java-determinant())
+* [`adjoint()`](Java-adjoint())
 * [`cofactor()`](Java-cofactor())
-* [`minor()`](Java-minor())
-* [`transpose()`](Java-transpose())
+* [`determinant()`](Java-determinant())
+* [`inverse()`](Java-inverse())
 * [`matrixOfCofactors()`](Java-matrixOfCofactors())
 * [`matrixOfMinors()`](Java-matrixOfMinors())
-* [`adjoint()`](Java-adjoint())
-* [`inverse()`](Java-inverse())
+* [`minor()`](Java-minor())
+* [`multiply()`](Java-multiply())
+* [`subtract()`](Java-subtract())
+* [`trace()`](Java-trace())
+* [`transpose()`](Java-transpose())
 
 ## Utilities
 * [`validMatrix()`](Java-validMatrix())
