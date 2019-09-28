@@ -1,6 +1,6 @@
 # Functions
 ## Mathmatics
-* [`trace()`](trace)
+* [`trace()`](Java---trace)
 * [`add()`](add)
 * [`subtract()`]()
 * [`multiply()`]()
