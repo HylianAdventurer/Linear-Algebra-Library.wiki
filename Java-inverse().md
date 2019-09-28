@@ -2,12 +2,12 @@
 Returns the [inverse](https://en.wikipedia.org/wiki/Invertible_matrix) of the given matrix
 
 ## Method Signatures
-### `public static double[][] inverse(double[][] m)`
+#### `public static double[][] inverse(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find the inverse of
 
 #### Returns
-* 'double[][]': The inverse of the given matrix
+* `double[][]`: The inverse of the given matrix
 * **`null`**: No inverse matrix exists for the given matrix
 
 #### Throws
