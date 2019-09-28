@@ -1,7 +1,7 @@
 # Functions
 ## Mathmatics
 * [`add()`](Java-add())
-* [`adjoint()`](Java-adjoint())
+* [`adjugateMatrix()`](Java-adjugateMatrix())
 * [`cofactor()`](Java-cofactor())
 * [`determinant()`](Java-determinant())
 * [`inverse()`](Java-inverse())
