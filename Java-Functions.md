@@ -14,11 +14,11 @@
 * [`transpose()`](Java-transpose())
 
 ## Utilities
-* [`validMatrix()`](Java-validMatrix())
-* [`getSize()`](Java-getSize())
 * [`getHeight()`](Java-getHeight())
 * [`getWidth()`](Java-getWidth())
+* [`getSize()`](Java-getSize())
 * [`isSquare()`](Java-isSquare())
-* [`newMatrix()`](Java-newMatrix())
 * [`newIdentityMatrix()`](Java-newIdentityMatrix())
+* [`newMatrix()`](Java-newMatrix())
 * [`toString()`](Java-toString())
+* [`validMatrix()`](Java-validMatrix())
