@@ -21,7 +21,7 @@
 * [`getWidth()`](Java-getWidth())
 * [`isSquare()`](Java-isSquare())
 * [`newMatrix()`](Java-newMatrix())
-* [`newIdentity()`](Java-newIdentity())
+* [`newIdentityMatrix()`](Java-newIdentityMatrix())
 * [`toString()`](Java-toString())
      * ### [Exceptions](Java-Exceptions)
 * **Matrix Exceptions**
