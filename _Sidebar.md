@@ -25,10 +25,10 @@
 * [`validMatrix()`](Java-validMatrix())
      * ### [Exceptions](Java-Exceptions)
 * **Matrix Exceptions**
-* [`MatrixRuntimeException`](Java-MatrixRuntimeException)
 * [`InvalidMatrixException`](Java-InvalidMatrixException)
-* [`NotSquareException`](Java-NotSquareException)
+* [`MatrixRuntimeException`](Java-MatrixRuntimeException)
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException)
+* [`NotSquareException`](Java-NotSquareException)
 * **Vector Exceptions**
 * [`VectorRuntimeException`](Java-VectorRuntimeException)
 * [`VectorSizeMismatchException`](Java-VectorSizeMismatchException)
