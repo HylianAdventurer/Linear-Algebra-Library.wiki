@@ -2,7 +2,7 @@
 Returns the [minor](https://en.wikipedia.org/wiki/Minor_(linear_algebra)) for a given matrix
 
 ## Method Signatures
-### `public static double[][] matrixOfMinors(double[][] m, int r, int c)`
+#### `public static double[][] matrixOfMinors(double[][] m, int r, int c)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find the minor of
 * `r` - `int`: The number of the row to be used to find the minor
