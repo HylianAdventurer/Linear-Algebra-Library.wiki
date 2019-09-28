@@ -1,0 +1,13 @@
+## Description
+Returns the width (the number of columns) of a given matrix
+
+## Method Signatures
+#### `public static int getWidth(double[][] m)`
+#### Parameters
+* `m` - `double[][]`: Matrix to find the width of
+
+#### Returns
+* `int`: The width of the matrix
+
+#### Throws
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
