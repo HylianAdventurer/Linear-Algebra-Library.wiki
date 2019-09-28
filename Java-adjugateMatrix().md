@@ -1,7 +1,7 @@
 ## Description
 Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a matrix
 
-## Method Signitures
+## Method Signatures
 ### `public static double[][] adjugateMatrix(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find adjugate matrix of
