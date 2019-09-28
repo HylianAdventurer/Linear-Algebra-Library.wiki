@@ -2,12 +2,12 @@
 Returns the [determinant](https://en.wikipedia.org/wiki/Determinant) of the given matrix
 
 ## Method Signatures
-### `public static double determinant(double[][] m)`
+#### `public static double determinant(double[][] m)`
 #### Parameters
 * `m` - `double[][]`: Matrix to find the determinant of
 
 #### Returns
-* 'double': The deteriminant of the matrix
+* `double`: The deteriminant of the matrix
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
