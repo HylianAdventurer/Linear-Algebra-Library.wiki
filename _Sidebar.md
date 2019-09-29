@@ -1,4 +1,4 @@
-# [Linear Algebra Library]()
+# [Linear Algebra Library](Home)
 * ## [Java](Java)
 <details><summary>Content</summary>
 
