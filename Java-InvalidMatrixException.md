@@ -1,5 +1,5 @@
 ### Declaration
-#### `public class InvalidMatrixException extends `[`MatrixRuntimeException`](Java-MatrixRuntimeException)
+#### `public class InvalidMatrixException extends`[`MatrixRuntimeException`](Java-MatrixRuntimeException)
 ## Description
 The `InvalidMatrixException` is thrown when a function attempts to use an "invalid" matrix. A matrix is considered "invalid" if the lengths of its rows are inconsistant. For example:
 
