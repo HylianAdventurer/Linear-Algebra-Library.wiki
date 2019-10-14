@@ -1,8 +1,6 @@
 ### Declaration
 #### `public class MatrixSizeMismatchException extends`[`MatrixRuntimeException`](Java-MatrixRuntimeException)
 ## Description
-The `MatrixSizeMismatchException` is thrown when a function expects a given matrix to be square and it is not.
+The `MatrixSizeMismatchException` is thrown when a function expects a two given matrices to have a specific size in relation to each other. The specifics differ between different functions and the Exception message will indicate what requirements there are for the function.
 
-You can prevent the exception from being thrown by using the [`isSquare()`](Java-isSquare()) function and ensuring it return true.
-
-If the exception is thrown, it can be caught and the problematic matrix will be store in `MatrixSizeMismatchException.matrix`.
+If the exception is thrown, it can be caught and the problematic matrices will be store in `MatrixSizeMismatchException.matrix` and `MatrixSizeMismatchException.matrix2`.
