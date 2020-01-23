@@ -11,4 +11,4 @@ Returns the value of a polynomial equation using a given value.
 * `double`: Value of polynomial
 
 ## Usage Notes
-* This is a private function and not meant for normal use. If the user wishes to use this function they should read the article on polynomial equations
+* This is a private function and not meant for normal use. If the user wishes to use this function they should read the article on [polynomial equations](Java-Polynomial-Equations)
