@@ -11,7 +11,7 @@ Returns a [linear transformation](https://en.wikipedia.org/wiki/Linear_map) of a
 * `double[]`: Transformed vector
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`VectorSizeMismatchException`](Java-VectorSizeMismatchException): Thrown when number of columns in the Transformation Matrix does not match the dimension of the input vector
 
 #### Uses
