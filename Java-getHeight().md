@@ -10,7 +10,7 @@ Returns the height (number of rows) of a matrix
 * `int`: The height of the matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
