@@ -10,7 +10,7 @@ Returns the [matrix of cofactors](https://en.wikipedia.org/wiki/Minor_(linear_al
 * `double[][]`: The matrix of cofactors for the given matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
