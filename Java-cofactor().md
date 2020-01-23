@@ -17,6 +17,7 @@ Returns the [cofactor](https://en.wikipedia.org/wiki/Minor_(linear_algebra)) of 
 
 #### Uses
 * [`determinant()`](Java-determinant())
+* [`isSquare()`](Java-isSquare())
 * [`minor()`](Java-minor())
 * [`validMatrix()`](Java-validMatrix())
 
