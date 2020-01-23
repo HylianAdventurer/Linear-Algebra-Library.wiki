@@ -13,7 +13,7 @@
 * [`validMatrix()`](Java-validMatrix())
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
-* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException) Thrown when m1 columns and m2 rows do not match
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
+* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException) Thrown when matrix1 columns and matrix2 rows do not match
 
 ## Usage Notes
