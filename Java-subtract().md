@@ -10,7 +10,7 @@
 * `double[][]`: The result matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown if sizes of matrices do not match
 
 #### Uses
