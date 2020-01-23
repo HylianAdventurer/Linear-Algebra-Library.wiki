@@ -10,7 +10,7 @@ Returns the [matrix of minors](https://en.wikipedia.org/wiki/Minor_(linear_algeb
 * `double[][]`: The matrix of minors for the given matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
