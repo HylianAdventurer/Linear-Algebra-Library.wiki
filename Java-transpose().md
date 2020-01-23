@@ -10,7 +10,7 @@ Returns the [transpose](https://en.wikipedia.org/wiki/Transpose) of a matrix
 * `double[][]`: The transpose of the matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
