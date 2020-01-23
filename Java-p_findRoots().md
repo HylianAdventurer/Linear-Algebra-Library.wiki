@@ -2,7 +2,7 @@
 Returns an array of roots for a given polynomial equation
 
 ## Method Signatures
-#### `public static double[] p_findRoots(double[] equation)`
+#### `private static double[] p_findRoots(double[] equation)`
 #### Parameters
 * `equation` - `double[]`: Polynomial equation to find roots of
 
@@ -15,4 +15,5 @@ Returns an array of roots for a given polynomial equation
 * [`p_removeRoot()`](Java-p_removeRoot())
 
 ## Usage Notes
-This function is not guaranteed to find all roots. This function may not find all roots for equations with multiple irrational roots.
+* This function is not guaranteed to find all roots. This function may not find all roots for equations with multiple irrational roots.
+* This is a private function and not meant for normal use. If the user wishes to use this function they should read the article on [polynomial equations](Java-Polynomial-Equations)
