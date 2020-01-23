@@ -10,7 +10,7 @@ Returns a boolean determined by whether or not the given matrix is [square](http
 * `boolean`: Whether or not the matrix is square or not
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
