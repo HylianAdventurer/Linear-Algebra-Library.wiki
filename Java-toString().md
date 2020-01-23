@@ -9,9 +9,9 @@ Returns a string that describes a matrix or vector
 #### Returns
 * `String`: String describing given matrix
 
-#### `public static String toString(double[][] vector)`
+#### `public static String toString(double[] vector)`
 #### Parameters
-* `vector` - `double[][]`: Vector to be described
+* `vector` - `double[]`: Vector to be described
 
 #### Returns
 * `String`: String describing given vector
