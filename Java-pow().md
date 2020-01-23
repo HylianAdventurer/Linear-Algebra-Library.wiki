@@ -11,7 +11,7 @@ Brings a given matrix to a given power.
 * `double[][]`: The resulting matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException`): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException`): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 * [`clone()`](Java-clone())
