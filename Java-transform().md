@@ -1,5 +1,5 @@
 ## Description
-Returns a [linear transformation](https://en.wikipedia.org/wiki/Linear_map) of a vector, based on a given matrix.
+Returns a [linear transformation](https://en.wikipedia.org/wiki/Linear_map) of a vector, based on a given matrix. (See also [`LinearTransformation`](Java-LinearTransformation))
 
 ## Method Signatures
 #### `public static double[][] transform(final double[][] matrix, final double[] vector)`
@@ -16,6 +16,3 @@ Returns a [linear transformation](https://en.wikipedia.org/wiki/Linear_map) of a
 
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
-
-## Usage Notes
-The adjugate matrix of a given matrix can only be found if the matrix is square. To prevent `NotSquareException`, make sure [`isSquare()`](Java-isSquare()) returns true.
