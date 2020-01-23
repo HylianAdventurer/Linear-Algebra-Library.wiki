@@ -10,7 +10,7 @@ Returns the [dot product](https://en.wikipedia.org/wiki/Dot_product) of two matr
 * `double`: Dot product of two matrices
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown when sizes of matrices do not match
 
 #### Uses
