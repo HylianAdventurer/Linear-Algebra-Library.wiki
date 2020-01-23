@@ -2,9 +2,9 @@
 Returns the [inverse](https://en.wikipedia.org/wiki/Invertible_matrix) of the given matrix
 
 ## Method Signatures
-#### `public static double[][] inverse(double[][] m)`
+#### `public static double[][] inverse(final double[][] matrix)`
 #### Parameters
-* `m` - `double[][]`: Matrix to find the inverse of
+* `matrix` - `double[][]`: Matrix to find the inverse of
 
 #### Returns
 * `double[][]`: The inverse of the given matrix
@@ -14,6 +14,13 @@ Returns the [inverse](https://en.wikipedia.org/wiki/Invertible_matrix) of the gi
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
+#### Uses
+* [`cofactor()`](Java-cofactor())
+* [`determinant()`](Java-determinant())
+* [`isSquare()`](Java-isSquare())
+* [`minor()`](Java-minor())
+* [`validMatrix()`](Java-validMatrix())
+
 ## Usage Notes
 * The inverse of a matrix can only possibly be found if the matrix is square. To prevent `NotSquareException`, make sure [`isSquare()`](Java-isSquare()) returns true.
-* Some matrices do not have an inverse matrix. If this occurs the function will return **`null`**. Any programs using `inverse()` should be prepare to handle this case.
+* Some matrices do not have an inverse matrix. If this occurs the function will return **`null`**. Any programs using `inverse()`should be prepare to handle this case.
