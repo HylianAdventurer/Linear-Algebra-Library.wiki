@@ -2,7 +2,7 @@
 Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a matrix
 
 ## Method Signatures
-#### `public static double[][] adjugateMatrix(double[][] matrix)`
+#### `public static double[][] adjugateMatrix(final double[][] matrix)`
 #### Parameters
 * `matrix` - `double[][]`: Matrix to find adjugate matrix of
 
