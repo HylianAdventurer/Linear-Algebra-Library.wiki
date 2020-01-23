@@ -10,7 +10,7 @@ Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a
 * `double[][]`: The adjugate matrix of the given matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
