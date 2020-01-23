@@ -11,7 +11,7 @@
 * `double[][]`: Result matrix after multiplication
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
