@@ -2,6 +2,9 @@
 * ## [Java](Java)
 <details><summary>Content</summary>
 
+### Concepts
+* [Validity](Java-Validity)
+
 ### [Functions](Java-Functions)
 <details>
  <summary>Mathematics</summary>
