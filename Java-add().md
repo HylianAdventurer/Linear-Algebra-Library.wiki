@@ -2,7 +2,7 @@
 Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](https://en.wikipedia.org/wiki/Euclidean_vector#Addition_and_subtraction) together.
 
 ## Method Signatures
-#### `public static double[][] add(double[][] matrix1, double[][] matrix2)`
+#### `public static double[][] add(final double[][] matrix1, final double[][] matrix2)`
 #### Parameters
 * `matrix1`, `matrix2` - `double[][]`: Matrices used for addition
 
@@ -16,7 +16,7 @@ Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](
 #### Uses
 * [`validMatrix()`](Java-validMatrix())
 
-#### `public static double[] add(double[] vector1, double[] vector2)`
+#### `public static double[] add(final double[] vector1, final double[] vector2)`
 #### Parameters
 * `vector1`, `vector2` - `double[]`: Vectors used for addition
 
