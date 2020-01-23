@@ -14,6 +14,6 @@
 
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
-* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException) Thrown when matrix1 columns and matrix2 rows do not match
+* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException) Thrown when `matrix1` columns and `matrix2` rows do not match
 
 ## Usage Notes
