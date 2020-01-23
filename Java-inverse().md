@@ -11,7 +11,7 @@ Returns the [inverse](https://en.wikipedia.org/wiki/Invertible_matrix) of the gi
 * **`null`**: No inverse matrix exists for the given matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
