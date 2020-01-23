@@ -2,9 +2,9 @@
 Returns the height (number of rows) of a matrix
 
 ## Method Signatures
-#### `public static int getHeight(double[][] m)`
+#### `public static int getHeight(final double[][] matrix)`
 #### Parameters
-* `m` - `double[][]`: Matrix to find trace of
+* `matrix` - `double[][]`: Matrix to find trace of
 
 #### Returns
 * `int`: The height of the matrix
