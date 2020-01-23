@@ -10,7 +10,7 @@ Returns the [determinant](https://en.wikipedia.org/wiki/Determinant) of the give
 * `double`: The deteriminant of the matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
