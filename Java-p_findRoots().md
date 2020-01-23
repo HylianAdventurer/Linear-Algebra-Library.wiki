@@ -1,0 +1,18 @@
+## Description
+Returns an array of roots for a given polynomial equation
+
+## Method Signatures
+#### `public static double[] p_findRoots(double[] equation)`
+#### Parameters
+* `equation` - `double[]`: Polynomial equation to find roots of
+
+#### Returns
+* `double[]`: Found roots of the polynomial equation
+
+#### Uses
+* [`p_polynomialDerivative()`](Java-p_polynomialDerivative())
+* [`p_polynomialValue()`](Java-p_polynomialValue())
+* [`p_removeRoot()`](Java-p_removeRoot())
+
+## Usage Notes
+This function is not guaranteed to find all roots. This function may not find all roots for equations with multiple irrational roots.
