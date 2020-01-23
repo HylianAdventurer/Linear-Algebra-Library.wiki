@@ -10,27 +10,47 @@
 * [`adjugateMatrix()`](Java-adjugateMatrix())
 * [`cofactor()`](Java-cofactor())
 * [`determinant()`](Java-determinant())
+* [`dotProduct()`](Java-dotProduct())
+* [`eigenvalues()`](Java-eigenvalues())
+* [`eigenvectors()`](Java-eigenvectors())
 * [`inverse()`](Java-inverse())
+* [`magnitude()`](Java-magnitude()`)
 * [`matrixOfCofactors()`](Java-matrixOfCofactors())
 * [`matrixOfMinors()`](Java-matrixOfMinors())
 * [`minor()`](Java-minor())
 * [`multiply()`](Java-multiply())
+* [`pow()`](Java-pow())
+* [`rowEchelon()`](Java-rowEchelon())
+* [`rowReducedEchelon()`](Java-rowReducedEchelon())
+* [`scalarMultiply()`](Java-scalarMultiply())
 * [`subtract()`](Java-subtract())
 * [`trace()`](Java-trace())
+* [`transform()`](Java-transform())
 * [`transpose()`](Java-transpose())
+* [`unitVector()`](Java-unitVector())
 
 </details>
 <details><summary>Utilities</summary>
 
+* [`clone()`](Java-clone())
 * [`getHeight()`](Java-getHeight())
 * [`getWidth()`](Java-getWidth())
-* [`getSize()`](Java-getSize())
 * [`isSquare()`](Java-isSquare())
 * [`newIdentityMatrix()`](Java-newIdentityMatrix())
-* [`newMatrix()`](Java-newMatrix())
 * [`toString()`](Java-toString())
 * [`validMatrix()`](Java-validMatrix())
 </details>
+<details><summary>Private</summary>
+
+* [`p_findRoots()`](Java-p_findRoots())
+* [`p_polynomialDerivative()`](Java-p_polynomialDerivative())
+* [`p_polynomialDeterminant()`](Java-p_polynomialDeterminant())
+* [`p_polynomialValue()`](Java-p_polynomialValue())
+* [`p_removeRoot()`](Java-p_removeRoot())
+</details>
+
+### Inner Classes
+* [`LinearTransformation`](Java-LinearTransformation)
 
 ### [Exceptions](Java-Exceptions)
 <details><summary>Matrix Exceptions</summary>
