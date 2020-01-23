@@ -16,6 +16,7 @@ Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a
 #### Uses
 * [`cofactor()`](Java-cofactor())
 * [`determinant()`](Java-determinant())
+* [`isSquare()`](Java-isSquare())
 * [`minor()`](Java-minor())
 * [`validMatrix()`](Java-validMatrix())
 
