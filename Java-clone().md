@@ -10,7 +10,7 @@ Returns an unique copy of a matrix
 * `double[][]`: Copy of the matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 
 #### Uses
 
