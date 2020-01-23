@@ -2,9 +2,9 @@
 Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a matrix
 
 ## Method Signatures
-#### `public static double[][] adjugateMatrix(double[][] m)`
+#### `public static double[][] adjugateMatrix(double[][] matrix)`
 #### Parameters
-* `m` - `double[][]`: Matrix to find adjugate matrix of
+* `matrix` - `double[][]`: Matrix to find adjugate matrix of
 
 #### Returns
 * `double[][]`: The adjugate matrix of the given matrix
@@ -12,6 +12,12 @@ Returns the [AdjugateMatrix](https://en.wikipedia.org/wiki/Adjugate_matrix) of a
 #### Throws
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
+
+#### Uses
+* [`cofactor()`](Java-cofactor())
+* [`determinant()`](Java-determinant())
+* [`minor()`](Java-minor())
+* [`validMatrix()`](Java-validMatrix())
 
 ## Usage Notes
 The adjugate matrix of a given matrix can only be found if the matrix is square. To prevent `NotSquareException`, make sure [`isSquare()`](Java-isSquare()) returns true.
