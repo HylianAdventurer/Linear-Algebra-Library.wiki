@@ -14,7 +14,7 @@
 * [`eigenvalues()`](Java-eigenvalues())
 * [`eigenvectors()`](Java-eigenvectors())
 * [`inverse()`](Java-inverse())
-* [`magnitude()`](Java-magnitude()`)
+* [`magnitude()`](Java-magnitude())
 * [`matrixOfCofactors()`](Java-matrixOfCofactors())
 * [`matrixOfMinors()`](Java-matrixOfMinors())
 * [`minor()`](Java-minor())
