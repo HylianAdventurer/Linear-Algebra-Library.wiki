@@ -2,7 +2,7 @@
 Returns the [cofactor](https://en.wikipedia.org/wiki/Minor_(linear_algebra)) of a matrix
 
 ## Method Signatures
-#### `public static double cofactor(double[][] matrix, int row, int column)`
+#### `public static double cofactor(final double[][] matrix, int row, int column)`
 #### Parameters
 * `matrix` - `double[][]`: The matrix to find the cofactor of
 * `row` - `int`: The row number used to find the cofactor
