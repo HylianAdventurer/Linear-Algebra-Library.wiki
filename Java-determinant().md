@@ -2,7 +2,7 @@
 Returns the [determinant](https://en.wikipedia.org/wiki/Determinant) of the given matrix
 
 ## Method Signatures
-#### `public static double determinant(double[][] matrix)`
+#### `public static double determinant(final double[][] matrix)`
 #### Parameters
 * `matrix` - `double[][]`: Matrix to find the determinant of
 
