@@ -20,4 +20,4 @@ Returns a polynomial equation solution to the determinant of a matrix with unkno
 * [`validMatrix()`](Java-validMatrix())
 
 ## Usage Notes
-* This is a private function and not meant for normal use. If the user wishes to use this function they should read the article on polynomial equations
+* This is a private function and not meant for normal use. If the user wishes to use this function they should read the article on [polynomial equations](Java-Polynomial-Equations)
