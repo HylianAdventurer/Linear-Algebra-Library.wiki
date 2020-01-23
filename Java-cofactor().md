@@ -12,7 +12,7 @@ Returns the [cofactor](https://en.wikipedia.org/wiki/Minor_(linear_algebra)) of 
 * `double`: The cofactor of the matrix given row and column
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
