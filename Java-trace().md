@@ -10,7 +10,7 @@ Returns the [trace](https://en.wikipedia.org/wiki/Trace_(linear_algebra)) of a m
 * `double`: The trace of the matrix
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
 #### Uses
