@@ -10,7 +10,7 @@ Returns an array of [eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and
 * `double[][]`: Array of found eigenvectors
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown when sizes of matrices do not match
 * [`NotSquareException`](Java-NotSquareException): Thrown when the matrix is not square
 
