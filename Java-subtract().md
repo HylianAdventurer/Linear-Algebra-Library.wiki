@@ -2,9 +2,9 @@
 [Subtracts](https://en.wikipedia.org/wiki/Matrix_addition) two matrices or vectors and returns the result
 
 ## Method Signatures
-#### `public static double[][] subtract(double[][] m1, double[][] m2)`
+#### `public static double[][] subtract(final double[][] matrix1, final double[][] matrix2)`
 #### Parameters
-* `m1`, `m2` - `double[][]`: Matrices being subtracted
+* `matrix1`, `matrix2` - `double[][]`: Matrices being subtracted
 
 #### Returns
 * `double[][]`: The result matrix
@@ -13,9 +13,12 @@
 * [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown if sizes of matrices do not match
 
-#### `public static double[] subtract(double[] v1, double[] v2)`
+#### Uses
+* [`validMatrix()`](Java-validMatrix())
+
+#### `public static double[] subtract(final double[] vector1, final double[] vector2)`
 #### Parameters
-* `v1`, `v2` - `double[]`: Vectors being subtracted
+* `vector1`, `vector2` - `double[]`: Vectors being subtracted
 
 #### Returns
 * `double[]`: The result vector
