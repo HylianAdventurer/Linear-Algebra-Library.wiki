@@ -10,7 +10,7 @@ Adds two [matrices](https://en.wikipedia.org/wiki/Matrix_addition) or [vectors](
 * `double[][]`: Resulting matrix from the sum of `matrix1` and `matrix2`
 
 #### Throws
-* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is invalid
+* [`InvalidMatrixException`](Java-InvalidMatrixException): Thrown when matrix is [invalid](Java-Validity)
 * [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException): Thrown when sizes of matrices do not match
 
 #### Uses
