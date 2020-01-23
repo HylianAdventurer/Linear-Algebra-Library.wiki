@@ -1,5 +1,5 @@
 # [Linear Algebra Library](Home)
-* ## [Java](Java)
+## [Java](Java)
 <details><summary>Content</summary>
 
 ### Concepts
