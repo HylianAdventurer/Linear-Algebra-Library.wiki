@@ -1,0 +1,6 @@
+* [`InvalidMatrixException`](Java-InvalidMatrixException)
+* [`MatrixRuntimeException`](Java-MatrixRuntimeException)
+* [`MatrixSizeMismatchException`](Java-MatrixSizeMismatchException)
+* [`NotSquareException`](Java-NotSquareException)
+* [`VectorRuntimeException`](Java-VectorRuntimeException)
+* [`VectorSizeMismatchException`](Java-VectorSizeMismatchException)
